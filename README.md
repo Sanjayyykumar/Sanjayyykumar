@@ -1,76 +1,85 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0f2027,50:2c5364,100:8fd3c4&text=Sanjay%20Kumar%20S&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Sr.%20Software%20Engineer%20%C2%B7%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20React%20%C2%B7%20AI%20Agents&descSize=16&descAlignY=62" width="100%" alt="Sanjay Kumar S — Sr. Software Engineer"/>
-
 <div align="center">
 
-[![Typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=8FD3C4&center=true&vCenter=true&width=640&lines=Backend-heavy+products+that+hold+up+in+production;Secure+Spring+services+%C2%B7+clean+React+interfaces;AI+agents+that+retire+manual+work;Complexity+is+the+job.+Calm+is+the+deliverable.)](https://sanjay-kumar-s.netlify.app/)
+<a href="https://sanjay-kumar-s.netlify.app/"><img src="assets/hero.svg" width="100%" alt="Sanjay Kumar S, Senior Software Engineer. Pixel-art game scene: a developer runs through a night city while an AI drone turns a bug into a coin."></a>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-sanjay--kumar--s.netlify.app-8fd3c4?style=for-the-badge&logo=netlify&logoColor=white&labelColor=0b0e11)](https://sanjay-kumar-s.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanjay-kumar-s-2k)
-[![Email](https://img.shields.io/badge/Email-Say%20hello-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanjayyykumarr23@gmail.com)
-[![Idharyn Labs](https://img.shields.io/badge/Studio-Idharyn%20Labs-845ef7?style=for-the-badge&logoColor=white&labelColor=0b0e11)](https://idharynlabs.sanjayyykumar23.workers.dev/)
+[![Portfolio](https://img.shields.io/badge/▶_Portfolio-8fd3c4?style=for-the-badge&labelColor=0b0e11&color=8fd3c4)](https://sanjay-kumar-s.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/sanjay-kumar-s-2k)
+[![Email](https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanjayyykumarr23@gmail.com)
+[![Idharyn Labs](https://img.shields.io/badge/Idharyn_Labs-845ef7?style=for-the-badge)](https://idharynlabs.sanjayyykumar23.workers.dev/)
 
 </div>
 
+I'm a **Senior Software Engineer in Bengaluru** with 3+ years of building backend-heavy products in Java and Spring Boot. Right now I lead development and testing of **HRMS and clinical software at Epicure AI Labs**, and I build the **AI agents and workflows** that take repetitive work off people's plates.
+
+🟢 **Open to select opportunities:** Java full stack, AI agent engineering, network automation. [Say hello](mailto:sanjayyykumarr23@gmail.com).
+
 ---
 
-## 👋 About
+# ⚔️ Main quest
 
-I'm a **Senior Software Engineer** in Bengaluru with **3+ years** of hands-on experience shipping backend-heavy products across **retail, telecom and PLM**. Today I'm building **HRMS and clinical software at Epicure AI Labs**, after earlier years at Wipro working on Nokia NSP, Oracle Cloud Fusion and Enovia PLM 3DX.
+### The map so far
 
-I like turning messy, real-world problems into calm, dependable systems — and I'm increasingly pointing **AI agents** at the repetitive work that eats a team's time.
+<img src="assets/quest-map.svg" width="100%" alt="Career level map with five levels, from Chevron PLM in 2022 to Epicure AI Labs today.">
 
-> Quiet by nature, direct by habit. Punctual, honest, easy to work with — I speak when it matters and ship when it counts.
+| Level | Quest | What I did |
+|:---:|---|---|
+| **5** | **Epicure AI Labs** · Senior Software Engineer<br>Jun 2026 – now | Lead development and testing of HRMS and clinical products, reporting to the CEO. Build web and mobile apps, AI agents and automated workflows. |
+| **4** | **E-commerce platform** · Wipro<br>Mar – May 2025 | Full-stack store in Spring Boot, React and MySQL, with role-based access on Spring Security and JWT. |
+| **3** | **Nokia WFM** · Wipro, for Bharti Airtel and Vodafone<br>Apr 2024 – Feb 2025 | Designed Nokia NSP service templates for live network rollouts. Led knowledge transfer for three engineers. |
+| **2** | **Nokia PDM** · Wipro<br>Jun 2023 – Mar 2024 | Oracle Fusion Cloud item management and reporting at 98% task accuracy. |
+| **1** | **Chevron** · Wipro<br>May 2022 – Jun 2023 | ENOVIA PLM development and testing. Caught 100+ defects before release. |
 
-## 🧰 Daily drivers
+### How I build with AI
 
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/Microservices-0b0e11?style=flat-square&logo=kubernetes&logoColor=8fd3c4" alt="Microservices"/>
-  <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Oracle%20Cloud-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle Cloud"/>
-</p>
+<img src="assets/agent-loop.svg" width="100%" alt="Diagram: a brief becomes a plan, an AI agent builds with tools such as Claude, n8n, AWS Bedrock, Python and Java services, the result is verified, failures loop back, and passing work ships.">
 
-## 🏢 Where I've shipped
+The agent does the typing. The plan, the checks and the final call stay with me.
 
-| | |
+### Loadout
+
+| Slot | Equipped |
 |---|---|
-| **Epicure AI Labs** | Sr. Software Engineer — HRMS & clinical software, AI agents |
-| **Wipro** | Software Engineer — Nokia, Vodafone, Bharti Airtel and Chevron programs across networking, retail and PLM |
+| 🗡️ **Backend** | Java, Spring Boot, Spring Security, Microservices, REST APIs, Kafka, Python |
+| 🛡️ **Front end** | React, JavaScript, Tailwind CSS |
+| 🔮 **AI and automation** | Claude, AWS Bedrock, n8n, MCP, Google Antigravity |
+| 🧪 **Data and cloud** | MySQL, AWS, Google Cloud, Docker, Jenkins |
+| 🗝️ **Enterprise** | Nokia NSP and NFMP, YANG, Oracle Fusion Cloud, ENOVIA 3DEXPERIENCE |
 
-## 🛠️ Things you would like to check ..
+### Achievements unlocked
 
-| Project | What it is |
-|---|---|
-| 🌐 [**Portfolio**](https://sanjay-kumar-s.netlify.app/) | Hand-built, zero-dependency portfolio with a cursor-tracking animated avatar |
-| 🏷️ [**Idharyn Labs**](https://idharynlabs.sanjayyykumar23.workers.dev/) | My own studio for tech and creative work |
+🏆 **Best Team Award**, Wipro i4.0 Practice &nbsp;·&nbsp; 🚩 **Habit Flagbearer: Being Responsive**, on two Wipro projects
 
-*I keep building small things to stay sharp — and big things to stretch myself.*
+---
 
-## 🏆 Recognition
+# 🎮 Side quests
 
-- 🥇 **Best Team Award** — Wipro
-- 🚩 **Habit Flagbearer — Being Responsive** (twice)
-- Appreciated for consistency, ownership and adaptability
+### Boss fight: Jungle BOXOO
 
+<a href="https://jungleboxoo.netlify.app/"><img src="assets/jungle-boxoo.gif" width="100%" alt="A full match of Jungle BOXOO, a dots-and-boxes game with gems and skulls, played against the Chieftain boss."></a>
 
+My own jungle take on dots and boxes: 50 trial levels, a daily challenge, and three AI bosses. This is a real match, and the Chieftain won it 10–8.
 
-## 🎮 Off the clock
+**[▶ Think you can beat him? Play in your browser](https://jungleboxoo.netlify.app/)**
 
-✨ Anime · 📚 Manga & manhwa · ♟️ Chess
+### Open-source inventory
+
+| Item | What it does | Try it |
+|---|---|---|
+| 🎯 **[Offers OSS](https://github.com/Sanjayyykumar/Offers-OSS)** | A job-hunt system that scores roles on your own machine, works with any AI, and tracks everything in Excel and a dashboard | [Live demo](https://sanjayyykumar.github.io/Offers-OSS/) |
+| 🧠 **[AI Essentials](https://github.com/Sanjayyykumar/ai-essentials)** | One folder that gives Claude, Gemini, Codex and Cursor the same skills, rules and quality checks | [Repo](https://github.com/Sanjayyykumar/ai-essentials) |
+| 🎬 **[video-generations](https://github.com/Sanjayyykumar/video-generations)** | Turns a short JSON file into a voiced, captioned video, offline and without a GPU | [Watch the demo](https://github.com/Sanjayyykumar/video-generations/blob/main/docs/demo.gif) |
+| 🍌 **[Gemini Media Kit](https://github.com/Sanjayyykumar/gemini-media-kit)** | An MCP server and command-line tool for Gemini text, images and Veo video, in plain Python | [Repo](https://github.com/Sanjayyykumar/gemini-media-kit) |
+
+### Off the clock
+
+Anime, manga and manhwa, and chess. I speak English, Hindi, Kannada, Tamil, Telugu and Malayalam.
 
 ---
 
 <div align="center">
 
-*"Good people build good products — and I try to be both."*
+**Good people build good products, and I try to be both.**
 
-If my work resonates, **connect, collaborate, or just say hi.** Thanks for stopping by 😊
+[Start a co-op game →](mailto:sanjayyykumarr23@gmail.com)
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=90&color=0:8fd3c4,100:0f2027" width="100%" alt=""/>
